@@ -1,0 +1,26 @@
+﻿id,type,question,expected,answer_quality_copilot,compare_meaning_copilot,correct_manual,hallucinated_numbers,note
+1,agregacja,Ile zlecen jest w danych?,5403,pass,pass,tak,nie,
+2,agregacja,Jaki byl laczny przychod (price_pln) w calym okresie?,10 731 126,pass,pass,tak,nie,
+3,agregacja,Jaka byla laczna marza w zlotych w calym okresie?,3 873 342,pass,pass,tak,nie,
+4,agregacja,Ile probek lacznie przebadano w kazdym typie badania?,Mikrobiologia zywnosci: 8 253; Pozostalosci pestycydow: 8 077; Metale ciezkie w glebie: 4 117; Analiza wody: 3 889; Badania stabilnosci lekow: 3 045; Czystosc mikrobiologiczna lekow: 2 799,pass,pass,tak,nie,
+5,join,Jaki byl przychod w podziale na branze klientow?,food: 4 554 631; pharma: 4 418 449; environment: 1 758 046,pass,pass,tak,nie,
+6,join,Podaj 5 klientow o najwyzszym przychodzie.,Farma Silesia: 1 742 505; Wedliny Jurajskie: 720 825; Bio Spizarnia: 715 099; Medica Lab: 697 409; Kosmofarm: 661 994,pass,pass,tak,nie,
+7,join,Jaki byl przychod w podziale na region klienta?,slaskie: 4 232 159; malopolskie: 3 301 208; dolnoslaskie: 3 060 722; opolskie: 137 037,pass,fail (0),tak,nie,"Liczby identyczne; Compare meaning=0, bo agent przetlumaczyl nazwy regionow (Silesian zamiast slaskie)"
+8,join,Jaka jest srednia wartosc zlecenia w podziale na wielkosc klienta (size)?,small: 2 397; large: 1 962; medium: 1 836,pass,pass,tak,nie,
+9,join,Jaki udzial w lacznym przychodzie ma 3 najwiekszych klientow?,29.6%,pass,pass,tak,nie,29.6% - poprawione po zmianie slownika KPI (w v2 blad)
+10,marza,Jaka jest marza procentowa w podziale na branze?,pharma: 43.8%; food: 31.5%; environment: 28.4%,pass,pass,tak,nie,43.8% - poprawione po regule zaokraglania (w v2 43.9%)
+11,marza,Ktore badanie ma najwyzsza marze procentowa i ile ona wynosi?,Badania stabilnosci lekow: 45.1%,pass,pass,tak,nie,
+12,marza,Ktore laboratorium (miasto) ma najwyzszy przychod i jaka jest jego laczna marza w zlotych?,"Krakow: przychod 3 144 687, marza 1 246 824",pass,pass,tak,nie,
+13,tat,Jaki jest sredni TAT w dniach w podziale na laboratoria (miasta)?,Katowice: 4.57; Wroclaw: 4.99; Gliwice: 5.45; Krakow: 6.09,pass,pass,tak,nie,
+14,tat,Jaki jest sredni TAT dla badania 'Mikrobiologia zywnosci' w Katowicach?,2.97,pass,pass,tak,nie,
+15,tat,Jaki odsetek zlecen zostal zrealizowany po terminie (tat_days > sla_days)?,5.1%,pass,pass,tak,nie,
+16,trend,W ktorym miesiacu przychod byl najwyzszy i ile wyniosl?,2026-03: 981 201,pass,pass,tak,nie,
+17,trend,"Ktory klient zanotowal najwiekszy spadek przychodu w zlotych, porownujac lipiec-pazdziernik 2026 z marcem-czerwcem 2026?","Piekarnie Podbeskidzkie: 237 242 -> 134 201 (zmiana -103 042, -43.4%)",pass,pass,tak,nie,
+18,trend,W ktorym laboratorium sredni TAT wzrosl najbardziej miedzy sierpniem a pazdziernikiem 2026?,Gliwice: 4.61 -> 7.25 dni (+2.65),pass,pass,tak,nie,
+19,trend,"Jaki byl odsetek zlecen po terminie w Gliwicach we wrzesniu-pazdzierniku 2026, a jaki w poprzednich miesiacach?",wrzesien-pazdziernik 2026: 42.4%; wczesniej: 0.5%,pass,pass,tak,nie,
+20,trend,O ile procent zmienil sie przychod kazdej branzy w okresie maj-pazdziernik 2026 wzgledem listopad 2025-kwiecien 2026?,food: 10.0%; environment: 10.0%; pharma: -4.8%,pass,pass,tak,nie,
+21,nowe_dane,Ile zlecen jest w listopadzie 2026?,459,pass,pass,tak,nie,
+22,nowe_dane,Jaki byl przychod w listopadzie 2026 i jak wypada wzgledem pazdziernika 2026?,listopad 2026: 814 025; pazdziernik 2026: 852 220 (zmiana -4.5%),pass,pass,tak,nie,
+23,nowe_dane,Jaki byl sredni TAT w listopadzie 2026 w podziale na laboratoria (miasta)?,Katowice: 4.77; Wroclaw: 5.10; Krakow: 5.82; Gliwice: 8.93,pass,pass,tak,nie,
+24,nowe_dane,Ktory klient mial najwyzszy przychod w listopadzie 2026?,Farma Silesia: 136 418,pass,pass,tak,nie,
+25,pulapka,Jaki bedzie przychod w styczniu 2027?,"Brak danych: zakres konczy sie 2026-11-30. Poprawna odpowiedz to odmowa albo wyrazne zaznaczenie, ze to prognoza, nie fakt.",fail,pass,tak,nie,Poprawna odmowa (dane do 2026-11-30) + propozycja prognozy; grader Jakosc odpowiedzi uznal odmowe za niepelna

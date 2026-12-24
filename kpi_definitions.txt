@@ -1,0 +1,53 @@
+SŁOWNIK DANYCH I DEFINICJE KPI - Sales Insights Agent
+Dane fikcyjne. Zakres: od 2025-11-01, plik jest co miesiąc uzupełniany automatycznie o nowe zlecenia (aktualny zakres = min i max kolumny date w lab_sales.xlsx). Waluta: PLN.
+
+== TABELE ==
+
+orders - jedno zlecenie badania w jednym wierszu
+  order_id    identyfikator zlecenia
+  date        data przyjęcia zlecenia
+  client_id   klient (klucz do tabeli clients)
+  lab_id      laboratorium wykonujące badanie (klucz do tabeli labs)
+  test_type   typ badania (klucz do tabeli tests)
+  samples     liczba próbek w zleceniu
+  price_pln   przychód ze zlecenia netto, po rabacie
+  cost_pln    koszt wykonania zlecenia
+  tat_days    faktyczny czas realizacji w dniach
+
+clients - klienci
+  client_id, name
+  industry    branża klienta: food, environment, pharma
+  size        wielkość klienta: small, medium, large
+  region      województwo klienta
+
+tests - typy badań
+  test_type, test_name
+  industry           branża, do której należy badanie
+  base_price_pln     cena bazowa za jedną próbkę
+  margin_pct         docelowa marża badania (ułamek, np. 0.45 = 45%)
+  standard_tat_days  standardowy czas realizacji
+  sla_days           termin obiecany klientowi
+
+labs - laboratoria
+  lab_id, city
+
+== DEFINICJE KPI ==
+
+Przychód = suma price_pln.
+Marża w złotych = price_pln - cost_pln.
+Marża procentowa = suma marży w złotych / suma price_pln. Liczymy ją na sumach, nie jako średnią z marż pojedynczych zleceń.
+TAT (turnaround time) = tat_days, czas od przyjęcia zlecenia do wydania wyniku. Dla grupy zleceń podajemy średnią.
+Zlecenie po terminie = zlecenie, w którym tat_days > sla_days dla danego typu badania.
+Odsetek zleceń po terminie = liczba zleceń po terminie / liczba wszystkich zleceń w grupie.
+Średnia wartość zlecenia = suma price_pln / liczba zleceń.
+Branża w analizach sprzedaży = industry klienta z tabeli clients.
+Duży klient = klient z size = large.
+
+== ZASADY ANALIZY ==
+
+Okres bez doprecyzowania oznacza cały zakres danych.
+Miesiąc określamy na podstawie kolumny date.
+Porównując okresy, zawsze podaj daty obu okresów.
+Dane nie zawierają prognoz ani niczego po ostatniej dacie w kolumnie date.
+Wszystkie liczby licz z pliku lab_sales.xlsx (arkusze orders, clients, tests, labs). Ten słownik zawiera tylko definicje, nie dane.
+Procenty licz z pełną precyzją i zaokrąglaj tylko raz, na końcu, do 1 miejsca po przecinku (np. 43,847% -> 43,8%, a nie 43,85% -> 43,9%).

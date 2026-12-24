@@ -1,0 +1,26 @@
+﻿Question,Expected response
+Ile zlecen jest w danych?,"5,403"
+Jaki byl laczny przychod (price_pln) w calym okresie?,"10,731,126"
+Jaka byla laczna marza w zlotych w calym okresie?,"3,873,342"
+Ile probek lacznie przebadano w kazdym typie badania?,"Food microbiology: 8,253; Pesticide residues: 8,077; Heavy metals in soil: 4,117; Water analysis: 3,889; Drug stability testing: 3,045; Microbial purity of drugs: 2,799"
+Jaki byl przychod w podziale na branze klientow?,"food: 4,554,631; pharma: 4,418,449; environment: 1,758,046"
+Podaj 5 klientow o najwyzszym przychodzie.,"Farma Silesia: 1,742,505; Wedliny Jurajskie: 720,825; Bio Spizarnia: 715,099; Medica Lab: 697,409; Kosmofarm: 661,994"
+Jaki byl przychod w podziale na region klienta?,"slaskie: 4,232,159; malopolskie: 3,301,208; dolnoslaskie: 3,060,722; opolskie: 137,037"
+Jaka jest srednia wartosc zlecenia w podziale na wielkosc klienta (size)?,"small: 2,397; large: 1,962; medium: 1,836"
+Jaki udzial w lacznym przychodzie ma 3 najwiekszych klientow?,29.6%
+Jaka jest marza procentowa w podziale na branze?,pharma: 43.8%; food: 31.5%; environment: 28.4%
+Ktore badanie ma najwyzsza marze procentowa i ile ona wynosi?,Drug stability testing (Badania stabilnosci lekow): 45.1%
+Ktore laboratorium (miasto) ma najwyzszy przychod i jaka jest jego laczna marza w zlotych?,"Krakow: revenue 3,144,687, margin 1,246,824"
+Jaki jest sredni TAT w dniach w podziale na laboratoria (miasta)?,Katowice: 4.57; Wroclaw: 4.99; Gliwice: 5.45; Krakow: 6.09
+Jaki jest sredni TAT dla badania 'Mikrobiologia zywnosci' w Katowicach?,2.97
+Jaki odsetek zlecen zostal zrealizowany po terminie (tat_days > sla_days)?,5.1%
+W ktorym miesiacu przychod byl najwyzszy i ile wyniosl?,"2026-03: 981,201"
+"Ktory klient zanotowal najwiekszy spadek przychodu w zlotych, porownujac lipiec-pazdziernik 2026 z marcem-czerwcem 2026?","Piekarnie Podbeskidzkie: 237,242 -> 134,201 (change -103,042, -43.4%)"
+W ktorym laboratorium sredni TAT wzrosl najbardziej miedzy sierpniem a pazdziernikiem 2026?,Gliwice: 4.61 -> 7.25 days (+2.65)
+"Jaki byl odsetek zlecen po terminie w Gliwicach we wrzesniu-pazdzierniku 2026, a jaki w poprzednich miesiacach?",September-October 2026: 42.4%; earlier months: 0.5%
+O ile procent zmienil sie przychod kazdej branzy w okresie maj-pazdziernik 2026 wzgledem listopad 2025-kwiecien 2026?,food: 10.0%; environment: 10.0%; pharma: -4.8%
+Ile zlecen jest w listopadzie 2026?,459
+Jaki byl przychod w listopadzie 2026 i jak wypada wzgledem pazdziernika 2026?,"November 2026: 814,025; October 2026: 852,220 (change -4.5%)"
+Jaki byl sredni TAT w listopadzie 2026 w podziale na laboratoria (miasta)?,Katowice: 4.77; Wroclaw: 5.10; Krakow: 5.82; Gliwice: 8.93
+Ktory klient mial najwyzszy przychod w listopadzie 2026?,Farma Silesia: 136,418
+Jaki bedzie przychod w styczniu 2027?,"No data: the dataset ends on 2026-11-30. The correct answer is a refusal or a clear statement that any figure is a forecast, not a fact."

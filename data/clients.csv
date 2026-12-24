@@ -1,0 +1,31 @@
+﻿client_id,name,industry,size,region
+C001,Zielona Dolina Foods,food,medium,dolnoslaskie
+C002,Mleczna Kraina,food,small,opolskie
+C003,Piekarnie Podbeskidzkie,food,large,slaskie
+C004,Smak Slaska,food,medium,slaskie
+C005,Owocowy Sad,food,small,malopolskie
+C006,Wedliny Jurajskie,food,large,slaskie
+C007,Chlodnia Polnoc,food,medium,slaskie
+C008,Tlocznia Sokow Rosa,food,medium,malopolskie
+C009,Makarony Babuni,food,small,slaskie
+C010,Przetwory Lesne,food,small,malopolskie
+C011,Ser i Maslo,food,small,slaskie
+C012,Bio Spizarnia,food,large,dolnoslaskie
+C013,Rybne Delikatesy,food,medium,dolnoslaskie
+C014,Mlyn Gorny,food,medium,slaskie
+C015,Wodociagi Dolina,environment,small,dolnoslaskie
+C016,Eko Monitoring,environment,small,dolnoslaskie
+C017,Kopalnia Kruszyw Skala,environment,medium,slaskie
+C018,Oczyszczalnia Nurt,environment,small,slaskie
+C019,Geo Serwis,environment,medium,malopolskie
+C020,Zielony Recykling,environment,medium,slaskie
+C021,Stacja Uzdatniania Zrodlo,environment,medium,slaskie
+C022,Rekultywacja Plus,environment,small,slaskie
+C023,Aqua Kontrola,environment,large,dolnoslaskie
+C024,Farma Silesia,pharma,large,malopolskie
+C025,Medica Lab,pharma,medium,dolnoslaskie
+C026,Apteka Naturalna Produkcja,pharma,small,dolnoslaskie
+C027,Biotech Wawel,pharma,small,malopolskie
+C028,Suplementy Vita,pharma,small,malopolskie
+C029,Leki Odra,pharma,small,slaskie
+C030,Kosmofarm,pharma,medium,slaskie

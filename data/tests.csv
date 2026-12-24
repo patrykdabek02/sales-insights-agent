@@ -1,0 +1,7 @@
+﻿test_type,test_name,industry,base_price_pln,margin_pct,standard_tat_days,sla_days
+T1,Mikrobiologia zywnosci,food,180,0.28,3,5
+T2,Pozostalosci pestycydow,food,420,0.33,5,7
+T3,Analiza wody,environment,150,0.25,4,6
+T4,Metale ciezkie w glebie,environment,310,0.3,6,8
+T5,Badania stabilnosci lekow,pharma,950,0.45,10,12
+T6,Czystosc mikrobiologiczna lekow,pharma,640,0.42,7,9
